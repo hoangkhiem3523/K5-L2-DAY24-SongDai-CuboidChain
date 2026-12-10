@@ -5,18 +5,18 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L3,s03f46,2448,Car,C,D,2,E6,chinh,co,T,"Tac gia dich hop gia xe ego vao tam (0.16, 0.10) thay vi xoa, da xoa"
 1,L3,s04f28,2476,Car,C,D,2,E6,chinh,co,T,"Tac gia dich hop gia xe ego vao tam (0.10, 0.14) thay vi xoa, da xoa"
 1,L3,s04f29,2494,Car,C,D,2,E6,chinh,co,PL,"Hop gia gan nham xe ego tai goc toa do (-0.43, -0.17), da xoa"
-1,L4,s01f42,120556,Cyclist,D,E,K1,E2,Major,1,K1,Hạ đáy chạm mặt đường g=-1.62m
-1,L4,s01f42,120556,Cyclist,D,E,K1,E4,Major,1,K1,Đổi sang Pedestrian do kích thước l=0.92m và dáng người đi bộ
-1,L4,s01f42,120570,Cyclist,D,E,K1,E2,Major,1,K1,Hạ đáy chạm mặt đường g=-0.98m
-1,L4,s01f42,120579,Cyclist,D,E,K1,E2,Major,1,K1,Hạ hộp lơ lửng chạm mặt đường g=-1.12m
-1,L4,s01f42,120758,Car,D,E,K1,E3,Major,1,K1,Giảm chiều cao h từ 2.42m xuống 1.65m theo chuẩn xe Car
-1,L4,s01f45,120593,Car,D,E,K1,E2,Minor,1,K1,Chỉnh đáy chạm nền đường g=-1.80m
-1,L4,s01f45,120607,Cyclist,D,E,K1,E2,Minor,1,K1,Hạ đáy chạm mặt đường g=-1.60m
-1,L4,s01f45,120610,Cyclist,D,E,K1,E2,Minor,1,K1,Hạ đáy chạm mặt đường g=-1.46m
-1,L4,s01f45,120623,Cyclist,D,E,K1,E2,Minor,1,K1,Hạ đáy chạm mặt đường g=-1.75m
-1,L4,s01f45,120623,Cyclist,D,E,K1,E4,Major,1,K1,Đổi sang Pedestrian và chỉnh kích thước l=0.90m
-1,L4,s03f49,120679,Cyclist,D,E,K1,E2,Major,1,K1,Chỉnh đáy chạm nền g=-1.75m
-1,L4,s03f49,120679,Cyclist,D,E,K1,E3,Major,1,K1,Tăng chiều cao h=1.55m và chiều dài l=1.75m theo chuẩn Cyclist
-1,L4,s03f49,120687,Car,D,E,K1,E2,Major,1,K1,Nâng đáy bị chìm dưới mặt đường lên g=-0.83m
-1,L4,s03f49,120692,Car,D,E,K1,E6,Major,1,K1,Xóa hộp nhiễu chỉ có 1 điểm LiDAR không có xe thật trên camera
-1,L4,s04f40,120748,Car,D,E,K1,E6,Major,1,K1,Xóa hộp nhiễu chỉ có 1 điểm LiDAR không có xe thật trên camera
+1,L4,s01f42,120556,Cyclist,D,E,2,E2,chinh,co,T,"Ha day cham mat duong g=-1.62m"
+1,L4,s01f42,120556,Cyclist,D,E,2,E4,chinh,co,T,"Doi sang Pedestrian do kich thuoc l=0.92m va dang nguoi di bo"
+1,L4,s01f42,120570,Cyclist,D,E,2,E2,chinh,co,T,"Ha day cham mat duong g=-0.98m"
+1,L4,s01f42,120579,Cyclist,D,E,2,E2,chinh,co,T,"Ha hop lo lung cham mat duong g=-1.12m"
+1,L4,s01f42,120758,Car,D,E,2,E3,chinh,co,T,"Giam chieu cao h tu 2.42m xuong 1.65m theo chuan xe Car"
+1,L4,s01f45,120593,Car,D,E,2,E2,phu,co,T,"Chinh day cham nen duong g=-1.80m"
+1,L4,s01f45,120607,Cyclist,D,E,2,E2,phu,co,T,"Ha day cham mat duong g=-1.60m"
+1,L4,s01f45,120610,Cyclist,D,E,2,E2,phu,co,T,"Ha day cham mat duong g=-1.46m"
+1,L4,s01f45,120623,Cyclist,D,E,2,E2,phu,co,T,"Ha day cham mat duong g=-1.75m"
+1,L4,s01f45,120623,Cyclist,D,E,2,E4,chinh,co,T,"Doi sang Pedestrian va chinh kich thuoc l=0.90m"
+1,L4,s03f49,120679,Cyclist,D,E,2,E2,chinh,co,T,"Chinh day cham nen g=-1.75m"
+1,L4,s03f49,120679,Cyclist,D,E,2,E3,chinh,co,T,"Tang chieu cao h=1.55m va chieu dai l=1.75m theo chuan Cyclist"
+1,L4,s03f49,120687,Car,D,E,2,E2,chinh,co,T,"Nang day bi chim duoi mat duong len g=-0.83m"
+1,L4,s03f49,120692,Car,D,E,2,E6,chinh,co,PL,"Xoa hop nhieu chi co 1 diem LiDAR khong co xe that tren camera"
+1,L4,s04f40,120748,Car,D,E,2,E6,chinh,co,PL,"Xoa hop nhieu chi co 1 diem LiDAR khong co xe that tren camera"

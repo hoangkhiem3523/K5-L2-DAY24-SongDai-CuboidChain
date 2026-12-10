@@ -1,6 +1,6 @@
 """Flag cuboids for review using a local VF point cloud and a snapshot CSV.
 
-Nhóm SongDai (K5-L2) · Day 24 · 7 luật QC tự động:
+Nhóm SongDai (K5-L2) · Day 24 · 8 luật QC tự động:
   1. rule_day          (E2): Đáy hộp lệch mặt đường > 0.30 m
   2. rule_size         (E3): Kích thước l/w/h ngoài khoảng ±15% theo lớp
   3. rule_pts          (E6): Hộp có < 5 điểm LiDAR (nghi hộp giả / che khuất nặng)
@@ -8,6 +8,7 @@ Nhóm SongDai (K5-L2) · Day 24 · 7 luật QC tự động:
   5. rule_aspect       (E3): Tỷ lệ dài/rộng bất thường (l < w ở xe, hoặc quá dẹt ở Pedestrian)
   6. rule_center_shift (E7): Tâm cụm điểm LiDAR lệch xa tâm hộp (hộp không che khuất)
   7. rule_roof_gap     (E2): Nóc hộp cao hơn đỉnh cụm điểm LiDAR > 0.45 m (hộp bị kéo quá cao)
+  8. rule_ego          (E6): Hộp giả gán nhầm chính xe ego quanh gốc tọa độ LiDAR (r < 2.0 m)
 """
 
 import argparse
@@ -190,6 +191,11 @@ def rule_roof_gap(box, ctx):
     top_z = box["z"] + box["h"] / 2.0
     p95_z = float(np.percentile(pts[:, 2], 95))
     return ["E2"] if (top_z - p95_z) > 0.45 else []
+
+
+def rule_ego(box, ctx):
+    """Flag false-positive boxes placed on top of the ego-vehicle near LiDAR origin (0, 0)."""
+    return ["E6"] if math.hypot(box["x"], box["y"]) < 2.0 else []
 
 
 def load_snapshot(path):

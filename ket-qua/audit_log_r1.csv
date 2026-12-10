@@ -1,1 +1,7 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s01f24,2369,Car,C,D,2,E6,chinh,co,PL,"Hop gia gan nham xe ego tai goc toa do (-0.05, 0.58), da xoa"
+1,L3,s01f37,2395,Car,C,D,2,E6,chinh,co,PL,"Hop gia gan nham xe ego tai goc toa do (0.04, 0.78), da xoa"
+1,L3,s03f45,2424,Car,C,D,2,E6,chinh,co,PL,"Hop gia gan nham xe ego tai goc toa do (0.12, -1.36), da xoa"
+1,L3,s03f46,2448,Car,C,D,2,E6,chinh,co,T,"Tac gia dich hop gia xe ego vao tam (0.16, 0.10) thay vi xoa, da xoa"
+1,L3,s04f28,2476,Car,C,D,2,E6,chinh,co,T,"Tac gia dich hop gia xe ego vao tam (0.10, 0.14) thay vi xoa, da xoa"
+1,L3,s04f29,2494,Car,C,D,2,E6,chinh,co,PL,"Hop gia gan nham xe ego tai goc toa do (-0.43, -0.17), da xoa"

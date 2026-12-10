@@ -1,1 +1,15 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f10,9702,Cyclist,A,C,2,E1,nang,co,T,"Xoay nguoc dau Cyclist 171.3 do (>90 do) theo camera tai (-10.38, 19.75)",khong
+2,L1,s01f11,9715,Pedestrian,A,C,2,E1,nang,co,T,"Xoay huong dau Pedestrian 125.4 do (>90 do) theo camera tai (-7.21, -12.35)",khong
+2,L1,s01f11,,Car,A,C,2,E5,nang,co,T,"Bo sot xe Car (4.96x1.93x2.18m) tai (14.50, 40.17), da ve them",khong
+2,L1,s03f05,9725,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.05, -19.03) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f05,9727,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (2.59, -32.96) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f09,9740,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.28, 20.44) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f09,9736,Car,A,C,2,E3,chinh,co,T,"Noi kich thuoc Car tu 3.91x1.78x1.54m len 4.40x2.20x1.67m om cum diem tai (-0.21, 8.56)",khong
+2,L1,s03f09,,Cyclist,A,C,2,E5,nang,co,T,"Bo sot Cyclist (1.54x0.87x1.32m) tai (-8.70, -10.49), da ve them",khong
+2,L1,s04f00,,Truck,A,C,2,E5,nang,co,T,"Bo sot Truck (11.61x3.55x2.76m) tai (20.43, 39.46), da ve them",khong
+2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (0.76x0.60x1.73m) tai (-14.58, -0.35), da ve them",khong
+2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (0.76x0.79x1.82m) tai (-14.75, 1.78), da ve them",khong
+2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (1.00x0.87x1.68m) tai (-15.38, 0.62), da ve them",khong
+2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (0.80x0.72x1.57m) tai (-15.21, 6.49), da ve them",khong
+2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (1.00x0.70x1.69m) tai (-15.39, 8.70), da ve them",khong

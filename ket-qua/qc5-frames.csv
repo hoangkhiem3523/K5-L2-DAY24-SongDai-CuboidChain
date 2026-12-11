@@ -1,1 +1,11 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f10,QF-01,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",B,A,Khong co E5 nang ton dong tren ban v1
+L1,s04f01,QF-02,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",B,A,Khong co E5 nang ton dong tren ban v1
+L2,s01f12,QF-03,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",C,A,Khong co E5 nang ton dong tren ban v1
+L2,s04f10,QF-04,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",C,A,Khong co E5 nang ton dong tren ban v1
+L3,s01f24,QF-05,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",D,A,Khong co E5 nang ton dong tren ban v1
+L3,s04f29,QF-06,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",D,A,Khong co E5 nang ton dong tren ban v1
+L4,s01f42,QF-07,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",E,A,Khong co E5 nang ton dong tren ban v1
+L4,s04f40,QF-08,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",E,A,Khong co E5 nang ton dong tren ban v1
+L5,s01f53,QF-09,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",A,A,Khong co E5 nang ton dong tren ban v1
+L5,s04f55,QF-10,dat,,,,,R5-MISS,"Quet toan canh BEV + camera trong 50m, khong phat hien vat the bi bo sot (0 E5)",A,A,Khong co E5 nang ton dong tren ban v1

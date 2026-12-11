@@ -1,11 +1,11 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
-2,L1,s01f10,9702.0,Cyclist,A,C,2,E1,nang,co,T,"Xoay nguoc dau Cyclist 171.3 do (>90 do) theo camera tai (-10.38, 19.75)",khong
-2,L1,s01f11,9715.0,Pedestrian,A,C,2,E1,nang,co,T,"Xoay huong dau Pedestrian 125.4 do (>90 do) theo camera tai (-7.21, -12.35)",khong
+2,L1,s01f10,9702,Cyclist,A,C,2,E1,nang,co,T,"Xoay nguoc dau Cyclist 171.3 do (>90 do) theo camera tai (-10.38, 19.75)",khong
+2,L1,s01f11,9715,Pedestrian,A,C,2,E1,nang,co,T,"Xoay huong dau Pedestrian 125.4 do (>90 do) theo camera tai (-7.21, -12.35)",khong
 2,L1,s01f11,,Car,A,C,2,E5,nang,co,T,"Bo sot xe Car (4.96x1.93x2.18m) tai (14.50, 40.17), da ve them",khong
-2,L1,s03f05,9725.0,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.05, -19.03) co co R_CENTER_SHIFT khong khop vat that tren camera",co
-2,L1,s03f05,9727.0,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (2.59, -32.96) co co R_CENTER_SHIFT khong khop vat that tren camera",co
-2,L1,s03f09,9740.0,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.28, 20.44) co co R_CENTER_SHIFT khong khop vat that tren camera",co
-2,L1,s03f09,9736.0,Car,A,C,2,E3,chinh,co,T,"Noi kich thuoc Car tu 3.91x1.78x1.54m len 4.40x2.20x1.67m om cum diem tai (-0.21, 8.56)",khong
+2,L1,s03f05,9725,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.05, -19.03) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f05,9727,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (2.59, -32.96) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f09,9740,Car,A,C,2,E6,chinh,co,T,"Xoa hop gia tai (-0.28, 20.44) co co R_CENTER_SHIFT khong khop vat that tren camera",co
+2,L1,s03f09,9736,Car,A,C,2,E3,chinh,co,T,"Noi kich thuoc Car tu 3.91x1.78x1.54m len 4.40x2.20x1.67m om cum diem tai (-0.21, 8.56)",khong
 2,L1,s03f09,,Cyclist,A,C,2,E5,nang,co,T,"Bo sot Cyclist (1.54x0.87x1.32m) tai (-8.70, -10.49), da ve them",khong
 2,L1,s04f00,,Truck,A,C,2,E5,nang,co,T,"Bo sot Truck (11.61x3.55x2.76m) tai (20.43, 39.46), da ve them",khong
 2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (0.76x0.60x1.73m) tai (-14.58, -0.35), da ve them",khong
@@ -13,14 +13,14 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (1.00x0.87x1.68m) tai (-15.38, 0.62), da ve them",khong
 2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (0.80x0.72x1.57m) tai (-15.21, 6.49), da ve them",khong
 2,L1,s04f01,,Pedestrian,A,C,2,E5,nang,co,T,"Bo sot Pedestrian (1.00x0.70x1.69m) tai (-15.39, 8.70), da ve them",khong
-2,L3,s01f37,2727.0,Car,C,E,1,E2,chinh,co,T,Chinh do cao day va chieu cao Car de khop mat duong va noc xe,co
-2,L3,s04f29,2769.0,Car,C,E,1,E7,chinh,co,T,Can tam Car doc truc Y khop cum diem phan xa LiDAR,co
-2,L4,s01f42,9784.0,Cyclist,D,E,2,E3,nang,co,K1,Doi nhan Cyclist sang Pedestrian do L < 1.10m va khong co xe dap theo CR-02,khong
-2,L4,s01f42,9792.0,Car,D,E,2,E3,nang,co,K1,Doi nhan Car sang Truck do H > 2.60m om cum diem xe tai,khong
-2,L4,s01f45,9810.0,Pedestrian,D,E,2,E2,chinh,co,K1,Ha day Pedestrian cham mat dat,co
-2,L4,s01f42,9772.0,Car,D,E,2,E7,chinh,co,K1,Can chinh tam Car doc theo cum diem LiDAR,co
+2,L3,s01f37,2727,Car,C,E,2,E2,chinh,co,T,Chinh do cao day va chieu cao Car de khop mat duong va noc xe,co
+2,L3,s04f29,2769,Car,C,E,2,E7,chinh,co,T,Can tam Car doc truc Y khop cum diem phan xa LiDAR,co
+2,L4,s01f42,9784,Cyclist,D,E,3,E3,nang,co,K1,Doi nhan Cyclist sang Pedestrian do L < 1.10m va khong co xe dap theo CR-02,khong
+2,L4,s01f42,9792,Car,D,E,3,E3,nang,co,K1,Doi nhan Car sang Truck do H > 2.60m om cum diem xe tai,khong
+2,L4,s01f45,9810,Pedestrian,D,E,3,E2,chinh,co,K1,Ha day Pedestrian cham mat dat,co
+2,L4,s01f42,9772,Car,D,E,3,E7,chinh,co,K1,Can chinh tam Car doc theo cum diem LiDAR,co
 2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (3.20x1.59x0.95m) tai (3.28, 56.32), da ve them",khong
 2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (4.08x2.01x1.29m) tai (20.51, 40.78), da ve them",khong
-2,L3,s01f37,2727,Cyclist,C,D,3,E1,nhe,co,T,"Chinh huong dau Cyclist 25.4 do khop huong di chuyen tren camera",khong
+2,L3,s01f37,2727,Cyclist,C,D,3,E1,nhe,co,T,Chinh huong dau Cyclist 25.4 do khop huong di chuyen tren camera,khong
 2,L2,s01f13,,Pedestrian,B,C,3,E5,nang,co,T,"Bo sot Pedestrian (0.56x0.55x1.60m) tai (-7.21, 6.05), da ve them",khong
 2,L2,s03f18,,Pedestrian,B,C,3,E5,nang,co,T,"Bo sot Pedestrian (0.75x1.00x1.67m) tai (-15.23, -14.24), da ve them",khong

@@ -19,3 +19,6 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L4,s01f42,9792.0,Car,D,E,2,E3,nang,co,K1,Doi nhan Car sang Truck do H > 2.60m om cum diem xe tai,khong
 2,L4,s01f45,9810.0,Pedestrian,D,E,2,E2,chinh,co,K1,Ha day Pedestrian cham mat dat,co
 2,L4,s01f42,9772.0,Car,D,E,2,E7,chinh,co,K1,Can chinh tam Car doc theo cum diem LiDAR,co
+2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (3.20x1.59x0.95m) tai (3.28, 56.32), da ve them",khong
+2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (4.08x2.01x1.29m) tai (20.51, 40.78), da ve them",khong
+2,L3,s01f37,2727,Cyclist,C,D,3,E1,nhe,co,T,"Chinh huong dau Cyclist 25.4 do khop huong di chuyen tren camera",khong

@@ -22,3 +22,5 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (3.20x1.59x0.95m) tai (3.28, 56.32), da ve them",khong
 2,L2,s01f12,,Car,B,D,2,E5,chinh,co,T,"Bo sot Car (4.08x2.01x1.29m) tai (20.51, 40.78), da ve them",khong
 2,L3,s01f37,2727,Cyclist,C,D,3,E1,nhe,co,T,"Chinh huong dau Cyclist 25.4 do khop huong di chuyen tren camera",khong
+2,L2,s01f13,,Pedestrian,B,C,3,E5,nang,co,T,"Bo sot Pedestrian (0.56x0.55x1.60m) tai (-7.21, 6.05), da ve them",khong
+2,L2,s03f18,,Pedestrian,B,C,3,E5,nang,co,T,"Bo sot Pedestrian (0.75x1.00x1.67m) tai (-15.23, -14.24), da ve them",khong
